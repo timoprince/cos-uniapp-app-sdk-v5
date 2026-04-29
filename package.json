@@ -1,0 +1,53 @@
+{
+  "name": "cos-uni-sdk-v5",
+  "version": "1.8.5",
+  "description": "腾讯云对象存储 COS uni-app SDK - 基于 cos-wx-sdk-v5 重构，支持 uni-app 全平台",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "cos",
+    "tencent",
+    "tencent-cloud",
+    "uni-app",
+    "uniapp",
+    "upload",
+    "storage",
+    "object-storage",
+    "cloud-storage",
+    "file-upload",
+    "wechat",
+    "weixin",
+    "miniprogram",
+    "h5",
+    "app"
+  ],
+  "author": "cos-uni-sdk-v5",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/cos-uni-sdk-v5.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/cos-uni-sdk-v5/issues"
+  },
+  "homepage": "https://github.com/yourusername/cos-uni-sdk-v5#readme",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/",
+    "src/",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.2.5"
+  },
+  "peerDependencies": {},
+  "devDependencies": {}
+}
+
